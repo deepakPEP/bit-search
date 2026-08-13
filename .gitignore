@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment secrets/config
+.env
+
+# macOS
+.DS_Store
+
+# Model binaries
+model/bitnet/*.gguf
+model/smollm/*.gguf
+
+# BitNet runtime build output
+runtime/BitNet/build/
+runtime/BitNet/models/
+runtime/BitNet/logs/
+
+# IDE
+.vscode/
+.idea/
