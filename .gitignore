@@ -28,3 +28,4 @@ runtime/BitNet/logs/
 # IDE
 .vscode/
 .idea/
+runtime/BitNet/
