@@ -1,4 +1,6 @@
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.api.search import router as search_router
 from app.config import MODEL_PROVIDER
@@ -16,12 +18,16 @@ app.include_router(
 )
 
 
+app.mount(
+    "/static",
+    StaticFiles(directory="app/static"),
+    name="static",
+)
+
+
 @app.get("/")
 async def root():
-    return {
-        "service": "bitsearch",
-        "model": MODEL_PROVIDER,
-    }
+    return FileResponse("app/static/index.html")
 
 
 @app.get("/health")

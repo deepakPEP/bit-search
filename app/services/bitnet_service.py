@@ -35,7 +35,7 @@ class BitNetService(ModelService):
                 },
             ],
             "temperature": 0,
-            "max_tokens": 64,
+            "max_tokens": 128,
             "stream": False,
         }
 
